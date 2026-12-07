@@ -1,0 +1,42 @@
+# Release notes
+
+What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
+
+## Next
+
+## 5.0.53
+
+*2026-12-06*
+
+- Driver Check says when a device has no driver because its module is blacklisted, on the loader's kernel command line (modprobe.blacklist) or in DSM's modprobe.d, instead of "did not load: look in the System Log".
+- Signing in to Arc Control is checked more strictly: a directory (domain/LDAP) account is never taken for a local account of the same name, and the sign-in data no longer passes through the command line of the helper that runs tasks as root.
+- A loader update or rebuild no longer leaves lines in DSM's bash_err.log after it finished.
+- No thin edge around boxes in the light design either: the sidebar's current page, dialogs, tab bars, icons and chart tooltips are set apart by their shadow alone, as in the dark one.
+
+## 5.0.50
+
+*2026-12-04*
+
+- Disks passed whole to a DSM VM (Proxmox scsi-block) no longer show as asleep: Arc Control shows their temperature and health and checks them for SMART alerts.
+- Upgrading Arc Control, and its Overview and Network pages on 4.4 models with a virtio network card, no longer write errors to DSM's bash_err.log.
+
+## 5.0
+
+*2026-10-10 to 2026-10-27 (5.0.0 to 5.0.24)*
+
+- **System Health on the Overview.** One card shows whether anything needs attention: temperatures, disks, storage and RAID. A warning can be cleared and only comes back if it gets worse
+- **Storage checks.** "Check all data" reads every file on a volume, shows its progress and can be stopped. Damaged files are listed by name, old errors are shown in amber and only new ones in red, and errors that need nothing done can be cleared
+- **System History:** charts from 1 hour to 30 days, collected in the background
+- **Your own dashboard:** cards can be moved and resized on the Overview, Monitoring and Health & History pages
+- **The widget** lets you choose its rows, shows System Health, fan, disk and NVMe temperatures and the network, and updates itself
+- **Alerts with your own limits.** DSM's notification settings now live here: alerts, their limits, webhook and Discord. Only the update and boot alerts are on by default
+- **Backups:** snapshots of the loader configuration, the encryption key, DSM's config backup and a full image of the loader stick
+- **Driver Check** on the Debug tab shows which hardware has a driver
+- Fewer false alarms: a disk is only reported as failing when it fails its own self-check, and messages from DSM's start no longer count as disk errors
+- Disks stay asleep while Arc Control is open, and Standby is shown correctly
+- The GPU card shows the real clock speed, and Standby while an Intel GPU sleeps
+- Sign in with SSO and with directory (domain/LDAP) administrators
+- A read-only monitoring API, with an example for ioBroker
+- Loader updates show their release notes properly, the progress bar only moves forward, and Arx's Update & Rebuild no longer says "Finish" before the rebuild is done
+- Click a disk's name to see its UUID. The M.2 preview in Storage Manager is no longer blocked by ad blockers
+- A new glass look, plain language everywhere and more help
