@@ -4,6 +4,8 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+- The benchmark says again why the graphics test could not run (5.1.1): a graphics card it could not test was left out of the report, as if it had not been selected.
+
 ## 5.0.53
 
 *2026-12-06*
