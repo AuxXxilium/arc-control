@@ -2,9 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.2
+
+*2026-12-13*
 
 - The benchmark says again why the graphics test could not run (5.1.1): a graphics card it could not test was left out of the report, as if it had not been selected.
+- The benchmark adds one line on what the graphics reports when its test cannot run, to find the cause faster (5.1.2).
 
 ## 5.0.53
 
