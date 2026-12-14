@@ -2,6 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.4
+
+*2026-12-14*
+
+- Update & Rebuild no longer refuses an Arx or Arc rebuild with "The new DSM build (about … MB) does not fit on the loader disk's third partition" when the new build would have fit. It now refuses only when not even a build as large as the current one fits. If a build still runs out of room, your current build is put back and the loader boots DSM as before.
+
 ## 5.1.3
 
 *2026-12-14*
