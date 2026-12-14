@@ -2,6 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.5
+
+*2026-12-14*
+
+- The benchmark shows the highest processor clock it measured during the CPU test, under the scores. It is left out where the system only reports a fixed clock, as in most VMs.
+
 ## 5.1.4
 
 *2026-12-14*
