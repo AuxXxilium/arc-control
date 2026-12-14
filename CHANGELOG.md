@@ -2,6 +2,14 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.3
+
+*2026-12-14*
+
+- Update & Rebuild works with Arc 5 again. After an update to Arc 5.0.x the rebuild stopped with "The loader image on /mnt/p3 could not be unpacked - check that the mountloader addon is installed": Arc 5 renamed its build program and Arc Control still looked for the old name.
+- Arc 5 and Arx 2 are new loaders: from Arc 4 or Arx 1 they are written as a new boot image, not installed as an update. Update & Rebuild no longer offers that update. It tells you to back up your configuration and write the new image to your USB stick (or replace the VM's boot image), with a link to the release. If Arc Control already updated your Arc 4 stick to Arc 5, write the new image as well. Updates within Arc 5, Arc 4 or Arx 2 work as before.
+- The benchmark shows the graphics clock it measured during its test under each graphics result, and for Intel graphics two marks for whether its firmware (GuC, HuC) runs.
+
 ## 5.1.2
 
 *2026-12-13*
