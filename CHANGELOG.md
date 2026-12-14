@@ -2,6 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.8
+
+*2026-12-14*
+
+- The benchmark shows the GuC and HuC marks of Intel graphics only where the graphics driver is meant to load that firmware. Where it does not by design, for example on 9th generation graphics with the i915 driver or on graphics without HuC, no mark appears, and ✗ now only means that firmware the driver wants is not running.
+
 ## 5.1.7
 
 *2026-12-14*
