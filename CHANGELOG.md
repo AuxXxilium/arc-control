@@ -2,6 +2,13 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.6
+
+*2026-12-14*
+
+- The processor clock no longer shows "--" when the frequency driver reports no clock or 0. It is now read from /proc/cpuinfo, core by core.
+- App installer 1.6.12: when a Surveillance Station install fails, it tells you why. If the Package Center build (9.3.1) is installed, which cannot be patched, it offers to replace it with 9.3.0 and keeps your recordings and settings. The DVA builds are offered only on DVA models.
+
 ## 5.1.5
 
 *2026-12-14*
