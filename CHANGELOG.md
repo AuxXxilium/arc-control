@@ -2,6 +2,13 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.7
+
+*2026-12-14*
+
+- The CPU's cores, threads and its performance/efficiency cores ("1P | 4E") stand right after the CPU name on the Overview and in Hardware Info, not in the card's title, since they describe the CPU and not the whole card.
+- On real hardware without a CPU frequency driver, CPU Control says once why: the BIOS gives DSM no speed steps (enable Intel SpeedStep (EIST) or AMD Cool'n'Quiet and, if offered, OS-controlled power management). The cards show "Driver: none" instead of "unknown", the governor says it has no effect without a driver, and CPU Frequency Scaling is hidden then. Nothing of this appears in a VM.
+
 ## 5.1.6
 
 *2026-12-14*
