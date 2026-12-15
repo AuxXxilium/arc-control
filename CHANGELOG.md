@@ -2,6 +2,23 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.9
+
+*2026-12-15*
+
+- On a system where the processor runs with HWP (Intel Speed Shift), the processor picks its own clock and the governor has no effect. CPU Control no longer shows CPU Governor, CPU Frequency Scaling and Dynamic Power Saving there, and they can no longer be changed, not even through the API. Energy Performance Preference is the setting that steers the CPU then. Hardware Info still shows the governor, with a note that it has no effect, and a small "HWP" pill next to the CPU driver shows that HWP is on.
+- Without HWP, Energy Performance Preference is no longer shown, since there is nothing to set. Instead the CPU Governor card says in one line why HWP is off, for example because the BIOS provides P-states. Before, it wrongly told you to boot without hwp_enable=0.
+- New in CPU Control: an Intel Speed Shift (HWP) switch, on Intel CPUs with HWP and a loader that boots the custom kernel. With HWP on, the default again with the next custom kernel, the processor picks its own clock and uses less power under load. With HWP off, the CPU governor sets the clock. The switch is saved in the loader and takes effect after a restart; until then the card says that a restart is needed.
+- New in CPU Control: Dynamic Scaling on AMD processors that have it (Ryzen 5000 and newer, Ryzen 4000 laptop processors, EPYC 7003 and newer) with a loader that boots the custom kernel, as on Intel: the processor picks its own clock, on by default, and the Dynamic Scaling card switches it off and on (saved in the loader, after a restart). Its four Energy Performance Preference modes and Clock Limit work there too. On AMD the CPU governor keeps its effect, so it stays on the page, and Hardware Info shows Dynamic beside it. Needs the next custom kernel release.
+- CPU Control no longer shows the No frequency driver notice in a virtual machine, where the host scales the CPU.
+- The CPU power in the CPU Control header is a pill, as in System Monitor, in one row with the Refresh button; on a phone that row sits under the title.
+- New in CPU Control: Clock Limit sets the lowest and highest CPU clock in MHz. It works with HWP and without, is set again after every restart and works together with Energy Performance Preference. Dynamic Power Saving stays within it, and Reset to Default gives the CPU its full range back.
+- With HWP on, a governor or Dynamic Power Saving saved before HWP was on shows as Old Speed Settings, with a button to remove it.
+- An update of Arc Control keeps your CPU settings (threads, governor, turbo, Energy Performance Preference, Clock Limit and the rest). Before, every update removed them.
+- Values that belong together now share one pill, with a thin line between them, for example the cores and threads of the CPU, or a CPU setting and Persisted. Before, they were joined by " | " or shown as separate pills. A card's buttons now sit in the same row as its pills, to their right.
+- New: CPU power. CPU Control, the Overview and System Monitor show live in Watts what the CPU draws, and the RAM as well where the CPU reports it, read from the CPU's own energy counter. Disks, fans, the board and power supply losses are not included.
+- Benchmark: the single-core test now runs on the fastest core, and processors with different kinds of cores show a single-core result for each kind.
+
 ## 5.1.8
 
 *2026-12-14*
