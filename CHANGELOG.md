@@ -2,6 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.10
+
+*2026-12-15*
+
+- Benchmark: the GPU line is shorter. It shows the clock, the firmware marks and how busy the graphics engine was, and no longer a power limit, which showed on healthy systems too.
+
 ## 5.1.9
 
 *2026-12-15*
