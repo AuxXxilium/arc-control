@@ -2,6 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.14
+
+*2026-12-17*
+
+- Notifications: if your Access Token is still registered with Discord, a note in amber now says that Discord notifications will be removed soon and how to link your Discord account in nDesk (Settings, Account), so your messages arrive in nDesk.
+
 ## 5.1.13
 
 *2026-12-17*
