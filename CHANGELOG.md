@@ -2,6 +2,30 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.13
+
+*2026-12-17*
+
+- System History has a new CPU Power card: what the CPU drew, in Watts, as the average of each recording interval, and the RAM as well where the CPU reports it. The CSV export has the same columns. Nothing is recorded in a virtual machine or while recording is off. Like the rest of the history it is kept in memory and only written to the system partition every six hours, so it does not wake the disks.
+- The CPU power in the Overview and System Monitor now changes together with the CPU Clock bars, and a reading that could not be taken no longer stays on screen as if it were current: it turns grey, and disappears if the next one fails too.
+- The sidebar gives each section its own colour. The page you are on keeps its normal text colour and is marked with a line in its section's colour.
+- In the chart legends, the name and the value sit on one line.
+
+## 5.1.12
+
+*2026-12-17*
+
+- Machines with two CPUs show it, for example "2 × Intel Xeon Silver 4214", in the Overview, Hardware Info and the report, and the cores and threads count is the total of both.
+- The performance and efficiency core count no longer misses cores whose threads report no clock. A two-socket Xeon with 24 cores showed 23 before.
+
+## 5.1.11
+
+*2026-12-16*
+
+- Notifications go to nDesk in place of Discord, and Access Tokens registered with nDesk count as registered.
+- An Intel or AMD graphics card whose Video Compute Runtime driver package is missing now says which package to install from Package Center, instead of only showing VAAPI errors. The benchmark then offers no GPU test and says the same.
+- Benchmark: the GPU test tries VAAPI first and Quick Sync only as a fallback, and a GPU without a result says why.
+
 ## 5.1.10
 
 *2026-12-15*
