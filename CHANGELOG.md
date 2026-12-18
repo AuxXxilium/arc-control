@@ -2,6 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.16
+
+*2026-12-18*
+
+- Benchmark 1.9.24: on systems whose kernel measures time wrongly (seen with some Intel N-series CPUs on the DSM 4.4 kernel), the CPU scores and the CPU clock came out far too high. The benchmark now checks the time against the system and hardware clocks, warns that the results of such a run are not correct and does not submit them. The CPU clock it shows never goes above the CPU's own top clock.
+
 ## 5.1.15
 
 *2026-12-17*
