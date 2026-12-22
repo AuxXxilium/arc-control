@@ -2,6 +2,18 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## Next
+
+- A power cut while Arc Control updates the loader no longer leaves a loader that does not start. The new version is written beside the installed one and takes its place in one step at the end, so the NAS starts with the complete old loader or the complete new one. From Arc 5.0.16 and Arx 2.0.16 on, the loader finishes an update that was cut off after that step by itself at the next start. This also protects the update from an older loader to one of these versions. Only an update between two older versions keeps a short moment at its end in which a power cut can leave a few files of the old version beside the new ones; run the update again then.
+- An update that does not fit on the loader disk is refused before anything changes, and the message says how much room is missing.
+- An update goes on when the browser is closed, the package is stopped or the job behind it ends. If it was stopped half-way after all, the next loader job finishes it first.
+- Where the boot loader itself (GRUB) changed, the loader installs it at its next start.
+- A power cut while the loader is rebuilt from DSM: from Arc 5.0.16 and Arx 2.0.16 on, the loader puts the build from before back or builds again by itself, and DSM starts. An older loader stays in Config Mode and asks for a build.
+- Settings that Arc Control writes to the loader disk (addons, governor, power profile, notifications, a restored configuration, MAC addresses, Go back by itself, Back to the previous version) are now each written in one step: after a power cut the file is the old one or the new one, never half of it.
+- Arc Control does not restart the NAS into the loader while it is updating or rebuilding it.
+- With a second loader disk connected (an old stick or a copy), Arc Control always works on the one the NAS was started from. Where the loader disk is a SATA, SCSI or NVMe disk and the DSM version is based on kernel 5.10, connect only one loader disk while you update.
+- After a change to an older loader version, the message says that it has to be rebuilt before the NAS restarts.
+
 ## 5.1.16
 
 *2026-12-18*
