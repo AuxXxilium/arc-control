@@ -12,6 +12,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 - Settings that Arc Control writes to the loader disk (addons, governor, power profile, notifications, a restored configuration, MAC addresses, Go back by itself, Back to the previous version) are now each written in one step: after a power cut the file is the old one or the new one, never half of it.
 - Arc Control does not restart the NAS into the loader while it is updating or rebuilding it.
 - With a second loader disk connected (an old stick or a copy), Arc Control always works on the one the NAS was started from. Where the loader disk is a SATA, SCSI or NVMe disk and the DSM version is based on kernel 5.10, connect only one loader disk while you update.
+- An update started right after another one ended no longer fails with "not a valid update".
 - After a change to an older loader version, the message says that it has to be rebuilt before the NAS restarts.
 
 ## 5.1.16
