@@ -2,8 +2,14 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.38
 
+*2026-12-23*
+
+- Three looks for the menu: One UI is the new default, with a color for each group; Corner marks the open page with a line round its corner, and Simple is the look so far. Choose it under Appearance.
+- The tabs of Apps & Permissions, Storage Health and Settings stand in a bar of their own, with a symbol for each, and are easier to hit on a phone.
+- The power reading of the CPU and the memory shows symbols instead of words. Point at it to see what is measured.
+- Pause live updates, in Settings: an open page stops asking for new figures after a time without activity that you choose, and goes on with your next move. Checks, alerts and the history keep running. The default is Never.
 - A power cut while Arc Control updates the loader no longer leaves a loader that does not start. The new version is written beside the installed one and takes its place in one step at the end, so the NAS starts with the complete old loader or the complete new one. From Arc 5.0.16 and Arx 2.0.16 on, the loader finishes an update that was cut off after that step by itself at the next start. This also protects the update from an older loader to one of these versions. Only an update between two older versions keeps a short moment at its end in which a power cut can leave a few files of the old version beside the new ones; run the update again then.
 - An update that does not fit on the loader disk is refused before anything changes, and the message says how much room is missing.
 - An update goes on when the browser is closed, the package is stopped or the job behind it ends. If it was stopped half-way after all, the next loader job finishes it first.
