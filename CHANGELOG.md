@@ -2,6 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## 5.1.39
+
+*2026-12-23*
+
+- In the menu look One UI the selected entry has the same plain grey as in Corner. The bar at the edge, the name and the symbol keep the color of their group.
+
 ## 5.1.38
 
 *2026-12-23*
