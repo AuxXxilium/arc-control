@@ -2,7 +2,9 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.41
+
+*2026-12-24*
 
 - In the menu looks One UI and Corner the selected entry stands on a faint tint of its group's color instead of grey, and its name is easier to read.
 - Arc Control opens faster and its package is about a quarter smaller. Pages are loaded one after the other instead of all at once, and the live values of the Overview take less work on the NAS.
