@@ -5,6 +5,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 ## Next
 
 - In the menu looks One UI and Corner the selected entry stands on a faint tint of its group's color instead of grey, and its name is easier to read.
+- Arc Control opens faster and its package is about a quarter smaller. Pages are loaded one after the other instead of all at once, and the live values of the Overview take less work on the NAS.
 
 ## 5.1.39
 
