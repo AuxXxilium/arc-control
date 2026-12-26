@@ -2,6 +2,10 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## Next
+
+- A right-click on a link opens a menu of Arc Control's own: open it in a new tab or copy its address.
+
 ## 5.1.41
 
 *2026-12-24*
