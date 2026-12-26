@@ -2,7 +2,9 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.45
+
+*2026-12-26*
 
 - Fleet: boxes that share a certificate, such as a wildcard certificate, can now be paired.
 - Storage Health: the 24 h wake-up trace is recorded in memory only. It no longer fills the system log, which could slow a NAS down badly.
