@@ -4,7 +4,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
-- Drives and network adapters are named by maker and model instead of sata1 or eth0 on System, Network, Storage Health and System History. The system's name appears when you point at one, and always where two are the same.
+- Drives and network adapters are named by maker and model instead of sata1 or eth0 on System, Network, Storage Health and System History. The system's name appears when you point at one.
 
 ## 5.1.45
 
