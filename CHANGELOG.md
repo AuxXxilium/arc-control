@@ -6,7 +6,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 - A right-click on a link opens a menu of Arc Control's own: open it in a new tab or copy its address.
 - The board on the Overview shows what is in it: lines lead to the processor, graphics, memory, network adapters and drives, each with its live readings (clock, temperature, power, size or link speed). A click opens the page behind it. The boxes with the details stand below it. On phones and with a picture of your own it stays as it was.
-- Overview: CPU power stands behind the processor's name, and the restart buttons are all at the same height.
+- Overview: cores, threads and CPU power stand in one pill behind the processor's name, and the restart buttons are all at the same height.
 
 ## 5.1.41
 
