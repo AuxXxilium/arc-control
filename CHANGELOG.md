@@ -2,9 +2,12 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.46
+
+*2026-12-26*
 
 - Drives and network adapters are named by maker and model instead of sata1 or eth0 on System, Network, Storage Health and System History. The system's name appears when you point at one.
+- Overview: the lines from the board to its devices are short.
 
 ## 5.1.45
 
