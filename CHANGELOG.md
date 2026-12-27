@@ -10,6 +10,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 - System History: choose which temperatures the chart shows. The choice is kept.
 - The front LEDs show which mode is active: automatic, on or off.
 - A volume with an SSD cache is named by its own RAID type. A RAID 0 with a cache was shown as SHR.
+- The model no longer reads "Unknown" for some minutes when two pages ask at the same moment.
 - Dialogs close with the x alone. Where there is something to save, Save stands at the bottom.
 - An app you installed by hand is no longer listed with an update to the version before it.
 - The load of a graphics card is that of its busiest part, and its name stands below: a card that converts videos no longer shows 0 %. All parts are listed in the details.
