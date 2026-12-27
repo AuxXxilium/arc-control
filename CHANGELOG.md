@@ -6,7 +6,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 - System: drives hang on their controller, each joined to it by a line, two controllers beside each other. NVMe drives have a group of their own.
 - System: under Network only the real ports and bonds are listed. A VLAN is on the Network page, together with the port it runs on.
-- Status corners: a card shows its state at its upper left corner. On the state card of every page green means all is well, amber and red ask for a look, blue is at work and grey is off. A device in the Fleet, a drive, a fan or a volume has its own.
+- Status corners: a card shows its state at its upper left corner. On the state card of every page green means all is well, amber and red ask for a look, blue is at work and grey is off. A device in the Fleet, a drive, a fan or a volume has its own. The Storage and Network cards of the Overview show the corner instead of the words OK and Connected; a word stands there only when something is wrong.
 - The statistics of the CPU clock show again how long the CPU was asleep, next to the lowest clock, normal and turbo.
 - A bell at the top of every page shows the latest messages and a loader update. Its number counts what is new since you last looked. The list at the end of the Overview is gone.
 - System History: choose which temperatures the chart shows. The choice is kept.
