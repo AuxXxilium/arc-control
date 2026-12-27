@@ -2,6 +2,11 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## Next
+
+- System: each controller has its drives in a box of its own, in two columns with a line to every drive.
+- Network ports without a cable have a grey corner, connected ones a green corner.
+
 ## 5.1.59
 
 *2026-12-27*
