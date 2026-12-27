@@ -2,6 +2,11 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## Next
+
+- The temperature limits for drives start at 55 °C, for NVMe drives at 70 °C, instead of 60 °C for both. They count for the temperature alert, the drive forecast and the warning on System Health. Limits you have saved stay, and an alert that is off stays off.
+- The weekly report, the log package from the Debug page and alerts show only the last four characters of serial numbers and MAC addresses.
+
 ## 5.1.46
 
 *2026-12-26*
