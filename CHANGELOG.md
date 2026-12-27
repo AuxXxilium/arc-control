@@ -4,6 +4,12 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+- System: drives hang on their controller, each joined to it by a line. NVMe drives have a group of their own.
+- The statistics of the CPU clock show again how long the CPU was asleep, next to the lowest clock, normal and turbo.
+- System History: choose which temperatures the chart shows. The choice is kept.
+- The front LEDs show which mode is active: automatic, on or off.
+- A volume with an SSD cache is named by its own RAID type. A RAID 0 with a cache was shown as SHR.
+- Dialogs close with the x alone. Where there is something to save, Save stands at the bottom.
 - An app you installed by hand is no longer listed with an update to the version before it.
 - The load of a graphics card is that of its busiest part, and its name stands below: a card that converts videos no longer shows 0 %. All parts are listed in the details.
 - The temperature limits for drives start at 55 °C, for NVMe drives at 70 °C, instead of 60 °C for both. They count for the temperature alert, the drive forecast and the warning on System Health. Limits you have saved stay, and an alert that is off stays off.
