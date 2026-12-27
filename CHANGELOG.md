@@ -2,8 +2,15 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.59
 
+*2026-12-27*
+
+- Every page has a new look: the state first, as one plain sentence, then pictures, rings and curves instead of long lists. Details are behind a button or the "?".
+- Overview: one card says whether the NAS is all right, with CPU, memory, temperature and storage as rings. Below it are the drives of each volume, the way to the internet, the loader and your apps.
+- Processes have a page of their own under Monitoring.
+- Buttons such as add, edit, delete, start and stop are icons. Their name appears when you point at one.
+- The board on the Overview shows the speed of the network port that leads to the router as well.
 - System: drives hang on their controller, each joined to it by a line, two controllers beside each other. NVMe drives have a group of their own.
 - System: under Network only the real ports and bonds are listed. A VLAN is on the Network page, together with the port it runs on.
 - Status corners: a card shows its state at its upper left corner. On the state card of every page green means all is well, amber and red ask for a look, blue is at work and grey is off. A device in the Fleet, a drive, a fan or a volume has its own. The Storage and Network cards of the Overview show the corner instead of the words OK and Connected. With several volumes each has its own corner, so you see at once which one is meant. The loader card is green while the loader is up to date and amber when there is an update.
