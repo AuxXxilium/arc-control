@@ -4,7 +4,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
-- System: drives hang on their controller, each joined to it by a line. NVMe drives have a group of their own.
+- System: drives hang on their controller, each joined to it by a line, two controllers beside each other. NVMe drives have a group of their own.
 - The statistics of the CPU clock show again how long the CPU was asleep, next to the lowest clock, normal and turbo.
 - System History: choose which temperatures the chart shows. The choice is kept.
 - The front LEDs show which mode is active: automatic, on or off.
