@@ -6,6 +6,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 - System: drives hang on their controller, each joined to it by a line, two controllers beside each other. NVMe drives have a group of their own.
 - The statistics of the CPU clock show again how long the CPU was asleep, next to the lowest clock, normal and turbo.
+- A bell at the top of every page shows the latest messages and a loader update. Its number counts what is new since you last looked. The list at the end of the Overview is gone.
 - System History: choose which temperatures the chart shows. The choice is kept.
 - The front LEDs show which mode is active: automatic, on or off.
 - A volume with an SSD cache is named by its own RAID type. A RAID 0 with a cache was shown as SHR.
