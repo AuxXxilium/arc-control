@@ -5,7 +5,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 ## Next
 
 - The temperature limits for drives start at 55 °C, for NVMe drives at 70 °C, instead of 60 °C for both. They count for the temperature alert, the drive forecast and the warning on System Health. Limits you have saved stay, and an alert that is off stays off.
-- The weekly report, the log package from the Debug page and alerts show only the last four characters of serial numbers and MAC addresses.
+- The weekly report, the log package and the system log on the Debug page and alerts show only the last four characters of serial numbers and MAC addresses.
 - The log package from the Debug page no longer contains secrets: the loader's access token, passwords, keys, cookies and webhook addresses are taken out. Delete older packages you posted in public.
 
 ## 5.1.46
