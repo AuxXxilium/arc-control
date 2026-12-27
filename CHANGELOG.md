@@ -4,6 +4,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+- An app you installed by hand is no longer listed with an update to the version before it.
 - The load of a graphics card is that of its busiest part, and its name stands below: a card that converts videos no longer shows 0 %. All parts are listed in the details.
 - The temperature limits for drives start at 55 °C, for NVMe drives at 70 °C, instead of 60 °C for both. They count for the temperature alert, the drive forecast and the warning on System Health. Limits you have saved stay, and an alert that is off stays off.
 - The weekly report, the log package and the system log on the Debug page and alerts show only the last four characters of serial numbers and MAC addresses.
