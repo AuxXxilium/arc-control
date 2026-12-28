@@ -2,6 +2,20 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## Next
+
+- Overview: CPU, memory, temperature, network and drives stand beside the picture of the board, each with its last hour. With several fans, each one has its own bar and percent, and one that stopped is named. The speed in rpm shows when you point at it.
+- Overview: Update, Rebuild and Configure are at the top right now, with the installed loader version and a newer one when there is one. The rings and the loader's own card are gone.
+- Overview: the Network card lists every network adapter with what goes through it now, and the picture of the board shows their IP addresses.
+- Overview: when a newer loader is out, the corner of the state card turns amber.
+- Overview: in a wide window the network stands to the right of the storage. Where that does not fit, the volumes stand side by side.
+- Overview: only the Storage card has a coloured corner. What is wrong with a volume stands in its own line, for example "Drive 5 reports errors".
+- Overview: storage controllers have short names, for example "LSI SAS2008".
+- Overview: with a picture of your own, the clock is in the CPU box and the other boxes stand in two columns of the same height. In a narrower window, load and temperature stand below the picture.
+- In DSM, Arc Control opens in a larger window, never larger than the desktop. If you opened it before, DSM keeps the size it remembers.
+- The menu ends after its last entry.
+- System History, Fleet and the memory alert count memory like the other pages, without the cache. Before, they showed more than was in use.
+
 ## 5.1.63
 
 *2026-12-28*
