@@ -9,6 +9,8 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 - System: every CPU core is a field that fills with its load. The numbers show when you point at it. Several processors stand apart, with their clusters of cores.
 - Update & Rebuild: "up to date" is only said when GitHub has answered. Its hourly limit no longer hides a new loader version, and an update works then as well.
 - System: three or more graphics cards stand together, all in the same size.
+- Overview and Apps & Permissions: the list of apps refreshes by itself while the page is open. Before, an app you started or stopped only showed after opening the page again.
+- Update & Rebuild: an arrow leads from your loader version to the newest one.
 
 ## 5.1.62
 
