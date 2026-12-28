@@ -2,7 +2,9 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.63
+
+*2026-12-28*
 
 - Overview: with a picture of your own, the parts stand beside it in labelled boxes again: CPU, GPU, board, memory, kernel, network and drives, with clock and temperature as bars.
 - Overview: a picture of your own keeps its shape. Before, one that was not square was squeezed. Choose your picture again to correct it.
