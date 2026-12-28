@@ -7,6 +7,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 - Overview: with a picture of your own, the parts stand beside it in labelled boxes again: CPU, GPU, board, memory, kernel, network and drives, with clock and temperature as bars.
 - Overview: a picture of your own keeps its shape. Before, one that was not square was squeezed. Choose your picture again to correct it.
 - System: every CPU core is a field that fills with its load. The numbers show when you point at it. Several processors stand apart, with their clusters of cores.
+- Update & Rebuild: "up to date" is only said when GitHub has answered. Its hourly limit no longer hides a new loader version, and an update works then as well.
 - System: three or more graphics cards stand together, all in the same size.
 
 ## 5.1.62
