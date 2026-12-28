@@ -5,6 +5,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 ## Next
 
 - Health report and Storage Health: disks behind a SAS controller (HBA) are included, SATA and SAS. Before, the report said "no S.M.A.R.T. readings yet" for them.
+- The dark look for DSM no longer touches Arc Proxy, VCRT and the NVIDIA driver, which have their own.
 
 ## 5.1.60
 
