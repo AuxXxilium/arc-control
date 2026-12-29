@@ -5,6 +5,9 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 ## Next
 
 - Arrows from and to the drives show what is read and written, in place of R and W.
+- **CPU:** the choice between Dynamic and Governor stands beside the modes. It takes effect after a restart.
+- Readings stand as tiles with a small picture, and the loader buttons on the Overview are lower.
+- Driver Check: when a drive does not start although its driver is there, it says so, with the reason from the system log. Another disk with a loader on it is named as such.
 
 ## 5.1.64
 
