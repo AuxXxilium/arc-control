@@ -2,7 +2,9 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.64
+
+*2026-12-29*
 
 - Overview: CPU, memory, temperature, network and drives stand beside the picture of the board, each with its last hour. With several fans, each one has its own bar and percent, and one that stopped is named. The speed in rpm shows when you point at it.
 - Overview: Update, Rebuild and Configure are at the top right now, with the installed loader version and a newer one when there is one. The rings and the loader's own card are gone.
