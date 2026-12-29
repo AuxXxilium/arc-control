@@ -2,7 +2,9 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.66
+
+*2026-12-29*
 
 - **Important:** a restart right after Rebuild, or Update and rebuild, could delete the boot files of the loader, and the NAS did not start any more. The job now says it is done only when the loader disk is released, and a restart before that is refused.
 
