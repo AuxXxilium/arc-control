@@ -2,11 +2,16 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.65
+
+*2026-12-29*
 
 - Arrows from and to the drives show what is read and written, in place of R and W.
 - **CPU:** the choice between Dynamic and Governor stands beside the modes. It takes effect after a restart.
-- Readings stand as tiles with a small picture, and the loader buttons on the Overview are lower.
+- Readings stand as tiles with a small picture. The loader buttons and the rings at the top are smaller.
+- Buttons such as Details, Statistics and Control are symbols now, with their name when you point at them. The menu on the left ends after its last entry.
+- The cards for drives, volumes and network ports show with one coloured corner how all of them are. Only the one with a fault is marked inside.
+- A network port with many transfer errors, or a port of a bond without a link, is told on the Overview.
 - Driver Check: when a drive does not start although its driver is there, it says so, with the reason from the system log. Another disk with a loader on it is named as such.
 
 ## 5.1.64
