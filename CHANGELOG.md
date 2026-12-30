@@ -2,7 +2,9 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.67
+
+*2026-12-30*
 
 - **Fleet: choose what the cards show.** The gear offers load, clock, GPU, network, power, UPS, SSD wear, the last backup and more. Each administrator has their own choice.
 - Fleet: a line for the last hour behind load, temperature and network.
