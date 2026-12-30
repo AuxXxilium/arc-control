@@ -2,8 +2,13 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.68
 
+*2026-12-30*
+
+- **Arc Control speaks German, French, Spanish, Russian and Turkish**, following your DSM language or your choice in the appearance menu. The desktop widget and Package Center do too. Dates and times follow the language.
+- Security: the terminal and the built-in helpers are up to date.
+- In every language but English the graphics figures no longer appear twice.
 - Overview: beside a picture of your own, the boxes with the hardware are in even rows.
 
 ## 5.1.67
