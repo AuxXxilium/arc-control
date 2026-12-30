@@ -2,6 +2,15 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## Next
+
+- **Fleet: choose what the cards show.** The gear offers load, clock, GPU, network, power, UPS, SSD wear, the last backup and more. Each administrator has their own choice.
+- Fleet: a line for the last hour behind load, temperature and network.
+- Fleet: storage, drives, CPU power and updates of all devices together on top. Devices with a problem come first.
+- Fleet opens faster, and a device that is switched off no longer holds up the page.
+- Fleet: serial numbers of drives are no longer sent to the other devices.
+- After a first installation from the command line, Arc Control answered with error 502 until it was started. It works at once now.
+
 ## 5.1.66
 
 *2026-12-29*
