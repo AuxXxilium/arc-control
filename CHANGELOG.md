@@ -5,6 +5,8 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 ## Next
 
 - **No more white flash in dark mode.** With the dark look on, the window was white for a moment before it turned dark.
+- **Fleet:** updates you have installed disappear from the list at once, not only with the next check.
+- **Fleet:** the window with the updates is no longer covered by the next device's card.
 
 ## 5.1.69
 
