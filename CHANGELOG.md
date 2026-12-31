@@ -2,6 +2,10 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## Next
+
+- **No more white flash in dark mode.** With the dark look on, the window was white for a moment before it turned dark.
+
 ## 5.1.69
 
 *2026-12-31*
