@@ -2,6 +2,10 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
+## Next
+
+- **Calmer cards:** the coloured corners are gone. A card is lightly tinted in amber or red only when something is wrong with it, with a dot of the same colour beside its name; everything that is fine simply looks normal.
+
 ## 5.1.71
 
 *2026-12-31*
