@@ -2,7 +2,9 @@
 
 What each Arc Control release brings, the newest first. Arc Control is installed and updated from DSM's Package Center. The loader's own notes are in [Arc](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md) and [Arx](https://github.com/AuxXxilium/arx/blob/main/CHANGELOG.md).
 
-## Next
+## 5.1.71
+
+*2026-12-31*
 
 - **Everything behind one gear:** the language, light and dark, the colour and all other settings are now in the gear at the top right, and the window opens in your language at once instead of changing to it piece by piece.
 
