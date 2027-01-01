@@ -4,6 +4,10 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+## 5.1.72
+
+*2027-01-01*
+
 - **Calmer cards:** the coloured corners are gone. A card is lightly tinted in amber or red only when something is wrong with it, with a dot of the same colour beside its name; everything that is fine simply looks normal.
 - **Arc Benchmark 2.0:** storage is measured past every cache, with 4K accesses and the time the slowest 1% take, so older storage results do not compare. The new kernel test leaves the disks out and shows what another kernel makes of the same NAS. CPU and GPU scores stay comparable. Results you publish go to nDesk and the public score list, and a stopped run leaves nothing behind.
 - **Background work on the efficiency cores:** on processors with performance and efficiency cores, scrubbing, media indexing and backups now run on the efficiency cores from the start, so the fast cores stay free for you. What you have chosen yourself stays as it is. Change it under CPU, Workload Core Assignment.
