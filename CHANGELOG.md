@@ -4,6 +4,8 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+- **Update & Rebuild shows the real release notes** of the loader, for every version since the one you have installed. Until now there was only a link.
+
 ## 5.1.72
 
 *2027-01-01*
