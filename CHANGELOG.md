@@ -5,7 +5,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 ## Next
 
 - **Update & Rebuild shows the real release notes** of the loader, for every version since the one you have installed. Until now there was only a link.
-- **Benchmark:** the processor's clock is shown on processors without turbo, too, and with turbo switched off.
+- **Benchmark:** the processor's clock is now measured instead of read from its driver. It is right on every processor, with and without turbo, and in a virtual machine.
 - Scroll bars in Chrome and Edge are slim and in the app's own look again.
 
 ## 5.1.72
