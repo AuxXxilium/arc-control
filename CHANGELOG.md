@@ -4,6 +4,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+- **Live values follow faster.** Load, clock, temperature and power are read every 3 seconds, drives, network and graphics on the Overview every 4, apps and fans every 5. Nothing is read while DSM has the window minimised or the browser tab is in the background; opened again, the page is up to date at once.
 - **The clock of an Intel GPU shows again under a light load.** With one video playing, the GPU Monitor mostly said Standby beside a load of a few percent. Standby now only shows while the GPU really rests.
 - **No more needless driver warnings on older boards.** The slow USB 1.1 controllers beside the fast ones, and Radeon graphics older than the amdgpu driver supports (such as the HD 4250 in an HP MicroServer), stay listed under Tools but no longer count as a problem. The warning can be switched on again there.
 
