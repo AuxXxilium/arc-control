@@ -4,6 +4,7 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+- **The clock of an Intel GPU shows again under a light load.** With one video playing, the GPU Monitor mostly said Standby beside a load of a few percent. Standby now only shows while the GPU really rests.
 - **No more needless driver warnings on older boards.** The slow USB 1.1 controllers beside the fast ones, and Radeon graphics older than the amdgpu driver supports (such as the HD 4250 in an HP MicroServer), stay listed under Tools but no longer count as a problem. The warning can be switched on again there.
 
 ## 5.1.74
