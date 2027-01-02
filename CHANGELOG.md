@@ -4,6 +4,8 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+- **No more needless driver warnings on older boards.** The slow USB 1.1 controllers beside the fast ones, and Radeon graphics older than the amdgpu driver supports (such as the HD 4250 in an HP MicroServer), stay listed under Tools but no longer count as a problem. The warning can be switched on again there.
+
 ## 5.1.74
 
 *2027-01-02*
