@@ -4,6 +4,10 @@ What each Arc Control release brings, the newest first. Arc Control is installed
 
 ## Next
 
+## 5.1.74
+
+*2027-01-02*
+
 - **Arc Benchmark 2.1: "Kernel IOPS" now shows the real differences between processors.** Until now one helper thread of the kernel held it back, so very different processors came out nearly alike. The new values are several times higher and do not compare with earlier ones. All other values do.
 
 ## 5.1.73
